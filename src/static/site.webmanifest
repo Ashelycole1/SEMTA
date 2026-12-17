@@ -1,0 +1,10 @@
+{
+  "name": "SEMTA",
+  "short_name": "SEMTA",
+  "description": "Affordable IoT, training and digital farming solutions made in Uganda.",
+  "icons": [{ "src": "/img/favicon.svg", "type": "image/svg+xml", "sizes": "any" }],
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#292f3f"
+}
