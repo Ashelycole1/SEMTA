@@ -131,6 +131,26 @@ CURVE = ('<svg class="hero-curve" viewBox="0 0 1440 90" preserveAspectRatio="non
          '<path d="M0 30c95 20 230 34 420 40 400 12 710-78 1020-32v14C1130 6 820 94 420 84 230 78 95 64 0 46z" fill="#f35e19"/>'
          '</svg>')
 
+PHOTOS_DIR = os.path.join(SRC, "static", "img", "photos")
+
+
+def photo(name):
+    """URL of a downloaded photo for this slot, or None."""
+    return f"/img/photos/{name}.jpg" if os.path.exists(os.path.join(PHOTOS_DIR, name + ".jpg")) else None
+
+
+def photoize(markup):
+    """Swap generated illustrations for real photos where a photo exists."""
+    def sub(m):
+        cls, name = m.group(1) or "", m.group(2)
+        url = photo(name)
+        if not url:
+            return m.group(0)
+        cls = (cls + " photo").strip()
+        return f'<img class="{cls}" src="{url}"'
+    return re.sub(r'<img (?:class="([^"]*)" )?src="/img/art/([a-z0-9-]+)\.svg"', sub, markup)
+
+
 # ---------------------------------------------------------------- content loading
 
 
@@ -161,7 +181,7 @@ def load_collection(folder, url_prefix):
         meta, body = read_fragment(os.path.join(d, f))
         slug = re.sub(r"^\d{4}-\d{2}-\d{2}-", "", f[:-5])
         meta.update(slug=slug, body=body, url=f"{url_prefix}{slug}/", collection=folder)
-        meta.setdefault("cover", f"/img/covers/{folder}-{slug}.svg")
+        meta.setdefault("cover", photo(f"{folder}-{slug}") or f"/img/covers/{folder}-{slug}.svg")
         items.append(meta)
     items.sort(key=lambda m: (m.get("date", ""), m.get("order", "")), reverse=True)
     if folder in ("solutions", "boards", "cases"):
@@ -197,9 +217,13 @@ def solution_card(item):
             f'<span class="text-link">{icon("arrow")} Read more</span></div></a></li>')
 
 
+def board_img(item):
+    return photo(f"board-{item['slug']}") or f"/img/boards/{item['slug']}.svg"
+
+
 def board_card(item):
     return (f'<li><a class="card board-card" href="{item["url"]}">'
-            f'<div class="media"><img src="/img/boards/{item["slug"]}.svg" alt="{html.escape(item["title"])} board" width="400" height="300" loading="lazy" decoding="async"></div>'
+            f'<div class="media"><img src="{board_img(item)}" alt="{html.escape(item["title"])} board" width="400" height="300" loading="lazy" decoding="async"></div>'
             f'<div class="content"><h3>{html.escape(item["title"])}</h3><p>{html.escape(item.get("summary", ""))}</p>'
             f'<span class="text-link">{icon("arrow")} Read more</span></div></a></li>')
 
@@ -246,7 +270,13 @@ def nav_html(active):
   <label for="nav-toggle" class="nav-burger" aria-hidden="true">{icon("menu", "icon open")}{icon("close", "icon close")}</label>
   <nav class="nav-links" aria-label="Main">
     <ul>{"".join(items)}</ul>
-    <a class="nav-cta" href="/contact/">{icon("mail")} Contact Us</a>
+    <div class="platforms">
+      <button type="button" aria-haspopup="true">{icon("hub")} Go to Platforms</button>
+      <ul class="platforms-menu">
+        <li><a href="/capacity-building/#semtalab">{icon("school")} SemtaLab</a></li>
+        <li><a href="/iot-edge-platform/#semtacloud">{icon("dashboard")} SemtaCloud Dashboard</a></li>
+      </ul>
+    </div>
   </nav>
 </header>"""
 
@@ -288,7 +318,7 @@ def footer_html():
   </div>
   <div class="footer-bottom">
     <span>&copy; {SITE["year"]} SEMTA. All rights reserved.</span>
-    <nav aria-label="Legal"><a href="/imprint/">Imprint</a><a href="/privacy/">Privacy</a></nav>
+    <nav aria-label="Legal"><a href="/imprint/">Imprint</a><a href="/privacy/">Privacy</a><a href="/credits/">Photo credits</a></nav>
   </div>
 </footer>"""
 
@@ -344,7 +374,7 @@ def article_page(item, data, crumbs):
     crumb_html = " / ".join(f'<a href="{h}">{html.escape(t)}</a>' for t, h in crumbs)
     hero_img = item["cover"]
     if item["collection"] == "boards":
-        hero_img = f"/img/boards/{item['slug']}.svg"
+        hero_img = board_img(item)
     more_title = {"articles": "More articles", "cases": "More use cases",
                   "solutions": "Other solutions", "boards": "Other boards"}[item["collection"]]
     more_html = ""
@@ -425,7 +455,7 @@ def main():
             rel = os.path.relpath(os.path.join(dirpath, f), pages_dir).replace("\\", "/")[:-5]
             url = "/" if rel == "index" else "/404/" if rel == "404" else f"/{rel}/"
             meta, body = read_fragment(os.path.join(dirpath, f))
-            write(url, layout(meta, render_tokens(body, data), url, assets))
+            write(url, layout(meta, photoize(render_tokens(body, data)), url, assets))
             if url != "/404/":
                 urls.append(url)
 
@@ -441,6 +471,26 @@ def main():
             meta = dict(it, nav=nav_key[coll])
             write(it["url"], layout(meta, article_page(it, data, crumbs[coll]), it["url"], assets))
             urls.append(it["url"])
+
+    # photo credits (licences require attribution)
+    db_path = os.path.join(SRC, "photos.json")
+    if os.path.exists(db_path):
+        rows = []
+        for slot, c in sorted(json.load(open(db_path, encoding="utf-8")).items()):
+            lic = html.escape(c["license"])
+            if c.get("license_url"):
+                lic = f'<a href="{html.escape(c["license_url"])}" rel="noopener">{lic}</a>'
+            rows.append(f'<tr><td><img src="/img/photos/{slot}.jpg" alt="" width="120" height="80" loading="lazy" style="width:120px;height:80px;object-fit:cover;border-radius:4px"></td>'
+                        f'<td><a href="{html.escape(c["source"])}" rel="noopener">{html.escape(c["title"])}</a></td>'
+                        f'<td>{html.escape(c["author"])}</td><td>{lic}</td></tr>')
+        body = ('<article class="single" style="max-width:64rem"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a> / Photo credits</nav>'
+                '<h1>Photo credits</h1><p>Photos on this website come from Wikimedia Commons and are used under the free licences shown. '
+                'Thank you to the photographers. Photos may have been cropped.</p>'
+                '<div class="table-wrap"><table><thead><tr><th>Photo</th><th>Title</th><th>Author</th><th>Licence</th></tr></thead><tbody>'
+                + "".join(rows) + "</tbody></table></div></article>")
+        meta = {"title": "Photo credits", "description": "Credits and licences for photos used on the SEMTA website."}
+        write("/credits/", layout(meta, body, "/credits/", assets))
+        urls.append("/credits/")
 
     base = SITE["url"].rstrip("/")
     sitemap = ['<?xml version="1.0" encoding="UTF-8"?>',
