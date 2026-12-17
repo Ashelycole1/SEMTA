@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="195" height="48" viewBox="0 0 195 48" role="img" aria-label="SEMTA">
+<text x="2" y="38" font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="1" fill="#ffffff">SEMTA</text>
+<rect x="2" y="42" width="44" height="3" rx="1.5" fill="#F35E19"/>
+<circle cx="134" cy="25" r="2.4" fill="#F35E19"/>
+<path d="M139.5 19.5a8 8 0 0 1 0 11M144.5 14.5a15 15 0 0 1 0 21M149.5 9.5a22 22 0 0 1 0 31" fill="none" stroke="#F35E19" stroke-width="3.2" stroke-linecap="round"/>
+</svg>

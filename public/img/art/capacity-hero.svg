@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<defs><linearGradient id="capacityherog" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbfcfd"/><stop offset="1" stop-color="#eef1f5"/></linearGradient>
+<radialGradient id="capacityheror" cx=".7" cy=".35" r=".6"><stop offset="0" stop-color="#186dbf" stop-opacity=".28"/><stop offset="1" stop-color="#186dbf" stop-opacity="0"/></radialGradient></defs>
+<rect width="800" height="500" fill="url(#capacityherog)"/><rect width="800" height="500" fill="url(#capacityheror)"/>
+<circle cx="96.0" cy="100.0" r="55.0" fill="none" stroke="#186dbf" stroke-width="2.5" opacity="0.45"/><circle cx="96.0" cy="100.0" r="110.0" fill="none" stroke="#186dbf" stroke-width="2.5" opacity="0.36"/><circle cx="96.0" cy="100.0" r="165.0" fill="none" stroke="#186dbf" stroke-width="2.5" opacity="0.27"/><circle cx="96.0" cy="100.0" r="220.0" fill="none" stroke="#186dbf" stroke-width="2.5" opacity="0.18"/><circle cx="96.0" cy="100.0" r="275.0" fill="none" stroke="#186dbf" stroke-width="2.5" opacity="0.09"/>
+<path d="M0 390Q200 310 400 370T800 340V500H0z" fill="#e3e8ee"/>
+<path d="M0 440Q240 380 496 430T800 410V500H0z" fill="#d7dee6"/>
+<path d="M0 475C240 450 480 510 800 460V500H0z" fill="#f35e19"/>
+<g transform="translate(341.0 75.0) scale(1.550)"><path d="M24 20v156h160" fill="none" stroke="#292f3f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><rect x="46" y="110" width="22" height="58" rx="4" fill="#186dbf" opacity=".55"/><rect x="84" y="84" width="22" height="84" rx="4" fill="#186dbf" opacity=".75"/><rect x="122" y="60" width="22" height="108" rx="4" fill="#186dbf"/><path d="M44 96l38-26 38 12 50-52" fill="none" stroke="#292f3f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="170" cy="30" r="7" fill="#292f3f"/></g>
+</svg>
