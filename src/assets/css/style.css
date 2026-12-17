@@ -6,8 +6,8 @@
   --orange: #f35e19;
   --orange-dark: #d6471a;
   --orange-soft: #f48652;
-  --orange-ink: #b93d14;      /* orange for text and button fills: AA on white and tints */
-  --orange-ink-dark: #9a3412;
+  --orange-ink: #f35e19;      /* original SEMTA orange for links and buttons */
+  --orange-ink-dark: #d6471a;
   --blue: #186dbf;
   --text: #515b60;
   --heading: #3b4347;
@@ -90,6 +90,20 @@ p { margin: 0 0 1em; }
   transition: background .2s;
 }
 .nav-cta:hover { background: var(--orange-ink-dark); }
+.platforms { position: relative; margin-left: 1rem; }
+.platforms > button {
+  display: inline-flex; align-items: center; gap: .5rem;
+  padding: .85rem 1.1rem; border: 0; border-radius: 0;
+  background: var(--orange); color: #fff; font: inherit; font-size: 1rem; cursor: pointer;
+}
+.platforms-menu {
+  position: absolute; right: 0; top: 100%; min-width: 100%; z-index: 5;
+  display: none; padding: 0; margin: 0; list-style: none;
+  background: #f9f9f9; box-shadow: 0 8px 16px rgba(0, 0, 0, .2);
+}
+.platforms:hover .platforms-menu, .platforms:focus-within .platforms-menu { display: block; }
+.platforms-menu a { display: flex; align-items: center; gap: 1rem; padding: .75rem 1rem; color: #000; text-decoration: none; white-space: nowrap; }
+.platforms-menu a:hover { background: #ddd; color: var(--orange); }
 .nav-toggle { display: none; }
 .nav-burger { display: none; }
 
@@ -123,7 +137,10 @@ p { margin: 0 0 1em; }
   }
   .submenu a { color: #c9ced6; padding: .45rem .25rem; }
   .submenu a:hover { background: transparent; color: var(--orange-soft); }
-  .nav-cta { margin: 1.5rem 0 0; justify-content: center; padding: .9rem; font-size: 1.1rem; }
+  .platforms { margin: 1.5rem 0 0; }
+  .platforms > button { width: 100%; justify-content: center; }
+  .platforms-menu { position: static; display: block; background: var(--navy-deep); box-shadow: none; }
+  .platforms-menu a { color: #fff; }
   body.nav-open { overflow: hidden; }
 }
 
@@ -148,6 +165,8 @@ main { display: block; padding-top: var(--nav-h); min-height: 70vh; }
   .split .media-first { order: -1; }
 }
 .illustration { width: 100%; border-radius: var(--radius); }
+img.photo { aspect-ratio: 4 / 3; object-fit: cover; background: #e9ecef; }
+.page-hero img.photo, .slide img.photo { aspect-ratio: 16 / 10; }
 .center { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 1rem; margin-top: 2rem; }
 
 /* check-mark lists */
