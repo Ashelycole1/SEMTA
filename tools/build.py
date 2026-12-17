@@ -191,8 +191,8 @@ def card(item, kind):
 def solution_card(item):
     color = item.get("color", "#f35e19")
     return (f'<li><a class="card solution-card" href="{item["url"]}">'
-            f'<div class="badge">{art.rings(color)}<span class="mark" style="color:{color}">'
-            f'{icon(item.get("icon", "leaf"))}{html.escape(item.get("short", item["title"]))}</span></div>'
+            f'<div class="badge">{art.rings(color)}<span class="mark">'
+            f'<span style="color:{color}">{icon(item.get("icon", "leaf"))}</span>{html.escape(item.get("short", item["title"]))}</span></div>'
             f'<div class="content"><h3>{html.escape(item["title"])}</h3><p>{html.escape(item.get("summary", ""))}</p>'
             f'<span class="text-link">{icon("arrow")} Read more</span></div></a></li>')
 
