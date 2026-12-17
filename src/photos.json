@@ -1,0 +1,306 @@
+{
+  "slide-platform": {
+    "file": "File:2021-04-24-LoRaWAN-Mast-Sylt.jpg",
+    "title": "2021-04-24-LoRaWAN-Mast-Sylt",
+    "author": "Fabian Horst",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2021-04-24-LoRaWAN-Mast-Sylt.jpg"
+  },
+  "slide-training": {
+    "file": "File:Computers for Schools Uganda (5348564533).jpg",
+    "title": "Computers for Schools Uganda (5348564533)",
+    "author": "IICD from The Hague, The Netherlands",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Computers_for_Schools_Uganda_(5348564533).jpg"
+  },
+  "slide-farming": {
+    "file": "File:Albert with coffee farmers Uganda.jpg",
+    "title": "Albert with coffee farmers Uganda",
+    "author": "Andy Carlton",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Albert_with_coffee_farmers_Uganda.jpg"
+  },
+  "kit": {
+    "file": "File:ARDX - Arduino Experimentation Kit (Inside the box).jpg",
+    "title": "ARDX - Arduino Experimentation Kit (Inside the box)",
+    "author": "oomlout",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ARDX_-_Arduino_Experimentation_Kit_(Inside_the_box).jpg"
+  },
+  "dashboard": {
+    "file": "File:Laptop on desk book stacks (Unsplash).jpg",
+    "title": "Laptop on desk book stacks (Unsplash)",
+    "author": "freddie marriage fredmarriage",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Laptop_on_desk_book_stacks_(Unsplash).jpg"
+  },
+  "board-semtahat": {
+    "file": "File:Raspberry Pi 4 Model B - Side.jpg",
+    "title": "Raspberry Pi 4 Model B - Side",
+    "author": "Laserlicht",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Raspberry_Pi_4_Model_B_-_Side.jpg"
+  },
+  "articles-iot-learning-path": {
+    "file": "File:Working at the computer lab.jpg",
+    "title": "Working at the computer lab",
+    "author": "Shoodho",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Working_at_the_computer_lab.jpg"
+  },
+  "articles-solar-iot-design": {
+    "file": "File:Uganda (15671248150).jpg",
+    "title": "Uganda (15671248150)",
+    "author": "Rod Waddington",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Uganda_(15671248150).jpg"
+  },
+  "articles-data-protection-iot": {
+    "file": "File:Mobile phone shop (7550611126).jpg",
+    "title": "Mobile phone shop (7550611126)",
+    "author": "Oxfam East Africa",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mobile_phone_shop_(7550611126).jpg"
+  },
+  "solutions-livestock-tracking": {
+    "file": "File:Cattle farming in Ntungamo in Western Uganda 01.jpg",
+    "title": "Cattle farming in Ntungamo in Western Uganda 01",
+    "author": "Ssemmanda will",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cattle_farming_in_Ntungamo_in_Western_Uganda_01.jpg"
+  },
+  "solutions-cold-chain": {
+    "file": "File:Milk bulking at Kinyogoga Dairy Cooperative (40910049972).jpg",
+    "title": "Milk bulking at Kinyogoga Dairy Cooperative (40910049972)",
+    "author": "ILRI from Nairobi, Kenya",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Milk_bulking_at_Kinyogoga_Dairy_Cooperative_(40910049972).jpg"
+  },
+  "board-semtadev": {
+    "file": "File:Arduino Uno board.jpg",
+    "title": "Arduino Uno board",
+    "author": "JrawX",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Arduino_Uno_board.jpg"
+  },
+  "board-semtasense": {
+    "file": "File:TCS230 color sensor (33446952018).jpg",
+    "title": "TCS230 color sensor (33446952018)",
+    "author": "Dilshan Jayakody from Maharagama, Sri Lanka",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:TCS230_color_sensor_(33446952018).jpg"
+  },
+  "capacity-hero": {
+    "file": "File:Computers in Uganda (5348555011).jpg",
+    "title": "Computers in Uganda (5348555011)",
+    "author": "IICD from The Hague, The Netherlands",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Computers_in_Uganda_(5348555011).jpg"
+  },
+  "semtalab": {
+    "file": "File:Students using a computer laptop 01.jpg",
+    "title": "Students using a computer laptop 01",
+    "author": "Kwameghana(Bright Kwame Ayisi)",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Students_using_a_computer_laptop_01.jpg"
+  },
+  "hackathon": {
+    "file": "File:Hackathon participants 20221112-3.jpg",
+    "title": "Hackathon participants 20221112-3",
+    "author": "Ciell",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hackathon_participants_20221112-3.jpg"
+  },
+  "accelerate": {
+    "file": "File:10 Students Collaborating On Laptop Hands On.jpg",
+    "title": "10 Students Collaborating On Laptop Hands On",
+    "author": "Gkm563",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:10_Students_Collaborating_On_Laptop_Hands_On.jpg"
+  },
+  "research-hero": {
+    "file": "File:Coffee and banana plantation in Uganda.jpg",
+    "title": "Coffee and banana plantation in Uganda",
+    "author": "Kateregga1",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffee_and_banana_plantation_in_Uganda.jpg"
+  },
+  "farmers": {
+    "file": "File:A Banana Plantation in Masaka.jpg",
+    "title": "A Banana Plantation in Masaka",
+    "author": "Emma Oruk",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_Banana_Plantation_in_Masaka.jpg"
+  },
+  "about-hero": {
+    "file": "File:Sunrise in Kampala City Down town.jpg",
+    "title": "Sunrise in Kampala City Down town",
+    "author": "Abdushariff Muhumuza",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sunrise_in_Kampala_City_Down_town.jpg"
+  },
+  "articles-lorawan-rural-uganda": {
+    "file": "File:Green mountainous landscape in Katerera Subcounty in Western Uganda.jpg",
+    "title": "Green mountainous landscape in Katerera Subcounty in Western Uganda",
+    "author": "BalukuBrian",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Green_mountainous_landscape_in_Katerera_Subcounty_in_Western_Uganda.jpg"
+  },
+  "articles-soil-sensors-coffee": {
+    "file": "File:Coffee farmers harvesting coffee.jpg",
+    "title": "Coffee farmers harvesting coffee",
+    "author": "Jameswasswa",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffee_farmers_harvesting_coffee.jpg"
+  },
+  "articles-two-rainy-seasons": {
+    "file": "File:RAIN CLOUDS IN A MOUNTAINOUS AREA OF UGANDA.jpg",
+    "title": "RAIN CLOUDS IN A MOUNTAINOUS AREA OF UGANDA",
+    "author": "Sandie9W",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:RAIN_CLOUDS_IN_A_MOUNTAINOUS_AREA_OF_UGANDA.jpg"
+  },
+  "cases-water-management": {
+    "file": "File:Kirwa Primary School Rainwater Tank - le réservoir d'eau de pluies de l'école primaire de Kirwa (4134009757).jpg",
+    "title": "Kirwa Primary School Rainwater Tank - le réservoir d'eau de pluies de l'école primaire de Kirwa (4134009757)",
+    "author": "Photo taken by: E. Dusingizumuremyi. SuSanA Secretariat",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kirwa_Primary_School_Rainwater_Tank_-_le_r%C3%A9servoir_d%27eau_de_pluies_de_l%27%C3%A9cole_primaire_de_Kirwa_(4134009757).jpg"
+  },
+  "cases-cattle-rustling": {
+    "file": "File:Cattle at a kraal in Karamoja 06.jpg",
+    "title": "Cattle at a kraal in Karamoja 06",
+    "author": "EO3669",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cattle_at_a_kraal_in_Karamoja_06.jpg"
+  },
+  "cases-soil-quality-monitoring": {
+    "file": "File:Coffee farmers at work.jpg",
+    "title": "Coffee farmers at work",
+    "author": "Jameswasswa",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffee_farmers_at_work.jpg"
+  },
+  "solutions-smart-irrigation": {
+    "file": "File:Drip irrigation system.JPG",
+    "title": "Drip irrigation system",
+    "author": "Agne27 at English Wikipedia",
+    "license": "Public domain",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Drip_irrigation_system.JPG"
+  },
+  "solutions-water-monitoring": {
+    "file": "File:Borehole 01.jpg",
+    "title": "Borehole 01",
+    "author": "Amuzujoe",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Borehole_01.jpg"
+  },
+  "solutions-weather-stations": {
+    "file": "File:Mount Elgon.jpg",
+    "title": "Mount Elgon",
+    "author": "Rod Waddington",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mount_Elgon.jpg"
+  },
+  "board-semtaact": {
+    "file": "File:Arduino UNO, 7, 29-09-2024.jpg",
+    "title": "Arduino UNO, 7, 29-09-2024",
+    "author": "Kent Madsen",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Arduino_UNO,_7,_29-09-2024.jpg"
+  },
+  "certificate": {
+    "file": "File:University of Limpopo SWiP Project 16.jpg",
+    "title": "University of Limpopo SWiP Project 16",
+    "author": "Slippery slope302",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:University_of_Limpopo_SWiP_Project_16.jpg"
+  },
+  "articles-lake-water-quality": {
+    "file": "File:Ssese Islands on Lake Victoria.jpg",
+    "title": "Ssese Islands on Lake Victoria",
+    "author": "Jiame Josh",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ssese_Islands_on_Lake_Victoria.jpg"
+  },
+  "cases-weather-station": {
+    "file": "File:Vantage Vue weather station.jpg",
+    "title": "Vantage Vue weather station",
+    "author": "Camille Gévaudan",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vantage_Vue_weather_station.jpg"
+  },
+  "solution-lab": {
+    "file": "File:Computer Science lab, at block 247 lab 293 at the University of Botswana.jpg",
+    "title": "Computer Science lab, at block 247 lab 293 at the University of Botswana",
+    "author": "Sikolethu",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Computer_Science_lab,_at_block_247_lab_293_at_the_University_of_Botswana.jpg"
+  },
+  "solutions-energy-monitoring": {
+    "file": "File:Innovation Africa - solar panels.jpg",
+    "title": "Innovation Africa - solar panels",
+    "author": "IAfrica76",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Innovation_Africa_-_solar_panels.jpg"
+  },
+  "partners": {
+    "file": "File:Coffee farmers harvesting ready ripe coffee beans.jpg",
+    "title": "Coffee farmers harvesting ready ripe coffee beans",
+    "author": "Jameswasswa",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Coffee_farmers_harvesting_ready_ripe_coffee_beans.jpg"
+  },
+  "platform-hero": {
+    "file": "File:2021-04-17 - Umspannwerk der SH-Netz mit LoRaWAN Gateway.jpg",
+    "title": "2021-04-17 - Umspannwerk der SH-Netz mit LoRaWAN Gateway",
+    "author": "Fabian Horst",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2021-04-17_-_Umspannwerk_der_SH-Netz_mit_LoRaWAN_Gateway.jpg"
+  },
+  "gateway": {
+    "file": "File:2018-08-15 - DIY LoRaWAN Gateway (1).jpg",
+    "title": "2018-08-15 - DIY LoRaWAN Gateway (1)",
+    "author": "Fabian Horst",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2018-08-15_-_DIY_LoRaWAN_Gateway_(1).jpg"
+  }
+}
