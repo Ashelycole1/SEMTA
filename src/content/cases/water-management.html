@@ -1,0 +1,31 @@
+---
+title: Smart water tanks for homes, schools and health centres
+summary: How tank-level sensors, a local gateway and SMS alerts can stop water running out in Kampala and Wakiso.
+tag: Water
+motif: water
+color: #186dbf
+order: 1
+---
+<p>Many homes, schools and health centres around Kampala and Wakiso rely on storage tanks to cope with interruptions in piped supply. Nobody knows exactly how much water is left until a tap runs dry — usually at the worst time.</p>
+<h2>The solution</h2>
+<p>A SemtaSense node with an ultrasonic sensor is fixed under the tank lid. Every five minutes it measures the water level and sends it over LoRa to a SemtaGate, which can be several kilometres away in an urban area and further in the countryside.</p>
+<ul>
+  <li>The gateway hosts a simple app showing levels in real time, usage history and trends.</li>
+  <li>When the level drops below a set point, the caretaker receives an SMS.</li>
+  <li>When internet is available, data syncs to SemtaCloud so managers can follow all sites from one dashboard.</li>
+</ul>
+<h2>Hardware</h2>
+<div class="table-wrap"><table>
+  <tr><th>Part</th><th>Role</th></tr>
+  <tr><td>SemtaSense</td><td>Sensor node and LoRa radio</td></tr>
+  <tr><td>Waterproof ultrasonic sensor</td><td>Measures distance to the water surface</td></tr>
+  <tr><td>Small solar panel and lithium battery</td><td>Power without mains electricity</td></tr>
+  <tr><td>SemtaGate</td><td>Receives data, runs the app, syncs to the cloud</td></tr>
+  <tr><td>Weather-proof enclosure</td><td>Protects the electronics on the tank</td></tr>
+</table></div>
+<h2>What it changes</h2>
+<ul>
+  <li>Refills or deliveries are ordered before the tank is empty.</li>
+  <li>Leaks show up as unusual night-time usage.</li>
+  <li>Schools and clinics can plan around water availability.</li>
+</ul>
