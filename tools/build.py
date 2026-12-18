@@ -33,7 +33,7 @@ import art  # noqa: E402  (generated illustrations)
 # Change contact details here; every page picks them up on the next build.
 SITE = {
     "name": "SEMTA",
-    "url": "https://semta.vercel.app",
+    "url": "https://semtaapp.vercel.app",
     "tagline": "Affordable IoT, training and digital farming solutions made in Uganda.",
     "email": "info@semta.ug",
     "phone": "+256 700 000 000",
